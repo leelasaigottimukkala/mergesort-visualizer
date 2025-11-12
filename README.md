@@ -65,10 +65,17 @@ python merge_sort_visualizer.py
 
 Enter a list of numbers (e.g., 5, 3, 8, 1, 2) and click Start Sort to visualize the process.
 
-🎥 Demo Screenshot
 
-(Add your output screenshots here)
-Example:
+## 📷 Screenshots
+
+### 🟡 During Splitting
+![During Splitting](screenshots/output1.png)
+
+### 🟢 During Merging
+![During Merging](screenshots/output2.png)
+
+### 🔵 Final Sorted Output
+![Final Output](screenshots/output3.png)
 
 
 🧩 Example Input and Output
@@ -103,7 +110,7 @@ Improved UI/UX with speed slider and color customization
 Leela Sai Gottimukkala
 📧 leelasaigottimukkala@gmail.com
 
-🔗 LinkedIn
+🔗 LinkedIn http://linkedin.com/in/leela-sai-29may2003/
 
 ⭐ Support
 
